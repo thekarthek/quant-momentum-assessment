@@ -1,5 +1,11 @@
-# Quant Momentum Assessment
-BANGARU KARTHIKREDDY
+# Quantitative Developer
+Quant_Momentum
+
+Bangaru Karthikreddy  
+Implementation completed as part of a Quantitative Developer technical assessment.  
+GitHub: https://github.com/thekarthek
+Live Github : https://github.com/thekarthek/Quantitative_Developer
+
 
 ## 1. Overview
 
